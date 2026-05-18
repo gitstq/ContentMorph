@@ -1,0 +1,11 @@
+# ContentMorph - Zero Dependencies
+# This project uses only Python standard library
+# No external dependencies required!
+
+# Optional: For enhanced functionality with local LLM
+# ollama-python>=0.3.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
